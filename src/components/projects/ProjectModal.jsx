@@ -34,7 +34,6 @@ function ProjectModal({ project, onClose }) {
         event.preventDefault()
         closeModal()
       }}
-      onClose={onClose}
     >
       <div className="project-modal__header">
         <div>
@@ -44,6 +43,7 @@ function ProjectModal({ project, onClose }) {
         <button
           className="project-modal__close"
           type="button"
+          autoFocus
           aria-label="Fechar detalhes do projeto"
           onClick={closeModal}
         >

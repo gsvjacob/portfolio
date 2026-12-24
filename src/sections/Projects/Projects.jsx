@@ -54,6 +54,9 @@ function Projects() {
             Nenhum projeto corresponde aos filtros selecionados.
           </p>
         )}
+        <p className="visually-hidden" role="status" aria-live="polite">
+          {filteredProjects.length} projeto{filteredProjects.length === 1 ? '' : 's'} encontrado{filteredProjects.length === 1 ? '' : 's'}.
+        </p>
 
         <div className="project-grid">
           {filteredProjects.map((project, index) => (

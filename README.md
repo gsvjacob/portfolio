@@ -19,3 +19,19 @@ npm run dev
 ## Publicação estática
 
 A configuração `base: './'` permite que os recursos sejam resolvidos de forma relativa, facilitando a publicação em hospedagens estáticas como GitHub Pages.
+
+## Estrutura de conteúdo
+
+Os dados apresentados pelo portfólio ficam separados em `src/data/`:
+
+- `projects.js`: projetos, tecnologias, links e propriedades de apresentação.
+- `skills.js`: categorias e tecnologias.
+- `education.js`: formação, cursos e qualificações.
+
+## Revisão
+
+- O projeto utiliza Vite, React e JavaScript.
+- O tema principal é escuro e responsivo.
+- A navegação suporta teclado, conteúdo principal semântico e foco visível.
+- Os modais utilizam o elemento nativo `dialog`.
+- Animações respeitam `prefers-reduced-motion`.

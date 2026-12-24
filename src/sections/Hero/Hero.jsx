@@ -6,7 +6,7 @@ function Hero() {
   return (
     <section id="inicio" className="hero section" aria-labelledby="hero-title">
       <Container className="hero__grid">
-        <div className="hero__content">
+        <div className="hero__content" data-reveal>
           <p className="hero__eyebrow">
             <span aria-hidden="true" />
             Desenvolvimento de software
@@ -32,7 +32,7 @@ function Hero() {
           </div>
         </div>
 
-        <div className="hero__visual" aria-hidden="true">
+        <div className="hero__visual" aria-hidden="true" data-reveal>
           <div className="hero__panel">
             <div className="hero__panel-bar">
               <span />

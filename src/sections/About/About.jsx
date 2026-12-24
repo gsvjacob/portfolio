@@ -10,7 +10,7 @@ function About() {
           <h2 id="about-title">Aprendizado aplicado em projetos reais.</h2>
         </div>
 
-        <div className="about__grid">
+        <div className="about__grid" data-reveal>
           <div className="about__summary">
             <p>
               Sou estudante do curso técnico em Desenvolvimento de Sistemas pelo SENAI Botucatu,

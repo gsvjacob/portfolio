@@ -13,7 +13,7 @@ function Education() {
 
         <div className="timeline">
           {education.map((item) => (
-            <article className="timeline-item" key={item.id}>
+            <article className="timeline-item" key={item.id} data-reveal>
               <div className="timeline-item__marker" aria-hidden="true" />
               <div className="timeline-item__content">
                 {item.period && <span className="timeline-item__period">{item.period}</span>}

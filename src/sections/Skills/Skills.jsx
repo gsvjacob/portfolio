@@ -14,7 +14,7 @@ function Skills() {
 
         <div className="skills-grid">
           {skills.map((group, groupIndex) => (
-            <article className="skills-card" key={group.category}>
+            <article className="skills-card" key={group.category} data-reveal>
               <span className="skills-card__number">{String(groupIndex + 1).padStart(2, '0')}</span>
               <h3>{group.category}</h3>
               <ul>

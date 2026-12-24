@@ -6,9 +6,13 @@ import Skills from './sections/Skills/Skills.jsx'
 import Education from './sections/Education/Education.jsx'
 import Contact from './sections/Contact/Contact.jsx'
 import Footer from './components/common/Footer.jsx'
+import BackToTop from './components/common/BackToTop.jsx'
+import { useReveal } from './hooks/useReveal.js'
 import './App.css'
 
 function App() {
+  useReveal()
+
   return (
     <>
       <a className="skip-link" href="#main-content">
@@ -24,6 +28,7 @@ function App() {
         <Contact />
       </main>
       <Footer />
+      <BackToTop />
     </>
   )
 }

@@ -6,7 +6,7 @@ function Contact() {
   return (
     <section id="contato" className="section section--surface" aria-labelledby="contact-title">
       <Container>
-        <div className="contact-panel">
+        <div className="contact-panel" data-reveal>
           <div className="section-heading">
             <span className="section-heading__eyebrow">Contato</span>
             <h2 id="contact-title">Vamos conversar sobre tecnologia.</h2>

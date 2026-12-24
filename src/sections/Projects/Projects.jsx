@@ -1,9 +1,26 @@
+import { useState } from 'react'
 import Container from '../../components/common/Container.jsx'
 import Button from '../../components/common/Button.jsx'
+import ProjectModal from '../../components/projects/ProjectModal.jsx'
 import { projects } from '../../data/projects.js'
 import './Projects.css'
 
 function Projects() {
+  const [category, setCategory] = useState('Todos')
+  const [technology, setTechnology] = useState('Todos')
+  const [selectedProject, setSelectedProject] = useState(null)
+
+  const categories = ['Todos', ...new Set(projects.map((project) => project.category))]
+  const technologies = [
+    'Todos',
+    ...new Set(projects.flatMap((project) => project.technologies)),
+  ]
+
+  const filteredProjects = projects.filter((project) =>
+    (category === 'Todos' || project.category === category)
+    && (technology === 'Todos' || project.technologies.includes(technology)),
+  )
+
   return (
     <section id="projetos" className="section" aria-labelledby="projects-title">
       <Container>
@@ -13,14 +30,40 @@ function Projects() {
           <p>Projetos acadêmicos, estudos e aplicações desenvolvidas publicamente no GitHub.</p>
         </div>
 
+        <div className="project-filters" aria-label="Filtros de projetos">
+          <label>
+            Categoria
+            <select value={category} onChange={(event) => setCategory(event.target.value)}>
+              {categories.map((item) => (
+                <option key={item} value={item}>{item}</option>
+              ))}
+            </select>
+          </label>
+          <label>
+            Tecnologia
+            <select value={technology} onChange={(event) => setTechnology(event.target.value)}>
+              {technologies.map((item) => (
+                <option key={item} value={item}>{item}</option>
+              ))}
+            </select>
+          </label>
+        </div>
+
+        {filteredProjects.length === 0 && (
+          <p className="project-empty" role="status">
+            Nenhum projeto corresponde aos filtros selecionados.
+          </p>
+        )}
+
         <div className="project-grid">
-          {projects.map((project, index) => (
-            <article className="project-card" key={project.id}>
+          {filteredProjects.map((project, index) => (
+            <article className="project-card" key={project.id} data-reveal>
               <div className="project-card__preview" aria-label={`Prévia visual de ${project.name}`}>
                 <div className="project-card__preview-top">
                   <span>{project.status}</span>
                   <span>{String(index + 1).padStart(2, '0')}</span>
                 </div>
+                {project.featured && <span className="project-card__featured">Em destaque</span>}
                 <div className="project-card__preview-mark" aria-hidden="true">
                   {project.name.slice(0, 2).toUpperCase()}
                 </div>
@@ -36,6 +79,13 @@ function Projects() {
                   ))}
                 </ul>
                 <div className="project-card__actions">
+                  <button
+                    className="button button--primary"
+                    type="button"
+                    onClick={() => setSelectedProject(project)}
+                  >
+                    Ver detalhes
+                  </button>
                   <Button
                     href={project.repositoryUrl}
                     variant="secondary"
@@ -59,6 +109,12 @@ function Projects() {
           ))}
         </div>
       </Container>
+      {selectedProject && (
+        <ProjectModal
+          project={selectedProject}
+          onClose={() => setSelectedProject(null)}
+        />
+      )}
     </section>
   )
 }

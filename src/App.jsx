@@ -1,5 +1,12 @@
 import Header from './components/navigation/Header.jsx'
-import Container from './components/common/Container.jsx'
+import Hero from './sections/Hero/Hero.jsx'
+import About from './sections/About/About.jsx'
+import Projects from './sections/Projects/Projects.jsx'
+import Skills from './sections/Skills/Skills.jsx'
+import Education from './sections/Education/Education.jsx'
+import Contact from './sections/Contact/Contact.jsx'
+import Footer from './components/common/Footer.jsx'
+import './App.css'
 
 function App() {
   return (
@@ -9,14 +16,14 @@ function App() {
       </a>
       <Header />
       <main id="main-content" className="app-shell">
-        <Container>
-          <div className="stage-placeholder" aria-label="Estrutura inicial do portfólio">
-            <span className="stage-placeholder__eyebrow">Portfólio pessoal</span>
-            <h1>Gustavo Jacob</h1>
-            <p>Base visual e estrutural preparada para as próximas etapas.</p>
-          </div>
-        </Container>
+        <Hero />
+        <About />
+        <Projects />
+        <Skills />
+        <Education />
+        <Contact />
       </main>
+      <Footer />
     </>
   )
 }

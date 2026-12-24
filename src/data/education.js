@@ -1,1 +1,65 @@
-export const education = []
+export const education = [
+  {
+    id: 'desenvolvimento-sistemas',
+    name: 'Curso Técnico em Desenvolvimento de Sistemas',
+    institution: 'SENAI Botucatu',
+    period: 'Em andamento',
+    description: 'Formação técnica com projetos práticos voltados ao desenvolvimento de software.',
+  },
+  {
+    id: 'ensino-medio',
+    name: 'Ensino Médio',
+    institution: '',
+    period: 'Em andamento',
+    description: '',
+  },
+  {
+    id: 'ensino-fundamental',
+    name: 'Ensino Fundamental',
+    institution: '',
+    period: 'Concluído',
+    description: '',
+  },
+  {
+    id: 'excel-basico',
+    name: 'Excel Básico',
+    institution: '',
+    period: '',
+    description: '',
+  },
+  {
+    id: 'seguranca-trabalho',
+    name: 'Competência Transversal - Segurança no Trabalho',
+    institution: '',
+    period: '',
+    description: '',
+  },
+  {
+    id: 'fundamentos-ia',
+    name: 'FLUÊNCIA - Fundamentos da Inteligência Artificial',
+    institution: '',
+    period: '',
+    description: '',
+  },
+  {
+    id: 'seguranca-cibernetica',
+    name: 'Por dentro da Segurança Cibernética',
+    institution: '',
+    period: '',
+    description: '',
+  },
+  {
+    id: 'descarbonizacao',
+    name: 'Desvendando a Descarbonização',
+    institution: '',
+    period: '',
+    description: '',
+  },
+  {
+    id: 'etica-ia',
+    name: 'Ética na Inteligência Artificial',
+    institution: '',
+    period: '',
+    description: '',
+  },
+]

@@ -1,0 +1,10 @@
+.container {
+  width: min(calc(100% - 2 * var(--space-6)), var(--container-width));
+  margin-inline: auto;
+}
+
+@media (max-width: 640px) {
+  .container {
+    width: min(calc(100% - 2 * var(--space-4)), var(--container-width));
+  }
+}

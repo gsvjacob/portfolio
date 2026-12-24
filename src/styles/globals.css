@@ -16,7 +16,7 @@ body {
   margin: 0;
   background: var(--color-background);
   color: var(--color-text);
-  font-family: var(--font-sans);
+  font-family: var(--font-body);
   line-height: 1.5;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -30,10 +30,9 @@ body::before {
   z-index: -1;
   pointer-events: none;
   background:
-    linear-gradient(rgba(255, 255, 255, 0.018) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.018) 1px, transparent 1px);
-  background-size: 48px 48px;
-  mask-image: linear-gradient(to bottom, black, transparent 78%);
+    radial-gradient(circle at 82% 10%, rgba(255, 107, 26, 0.13), transparent 24rem),
+    repeating-linear-gradient(90deg, transparent 0 119px, rgba(243, 234, 211, 0.022) 120px),
+    repeating-linear-gradient(0deg, transparent 0 119px, rgba(243, 234, 211, 0.022) 120px);
 }
 
 a {

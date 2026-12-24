@@ -51,6 +51,12 @@ function Hero() {
           <div className="hero__tag hero__tag--bottom">JavaScript</div>
         </div>
       </Container>
+      <div className="hero__ticker" aria-hidden="true">
+        <div className="hero__ticker-track">
+          HTML / CSS / JAVASCRIPT / REACT / JAVA / PYTHON / MYSQL / GITHUB / &nbsp;
+          HTML / CSS / JAVASCRIPT / REACT / JAVA / PYTHON / MYSQL / GITHUB / &nbsp;
+        </div>
+      </div>
     </section>
   )
 }

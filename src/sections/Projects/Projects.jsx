@@ -67,9 +67,18 @@ function Projects() {
                   <span>{String(index + 1).padStart(2, '0')}</span>
                 </div>
                 {project.featured && <span className="project-card__featured">Em destaque</span>}
-                <div className="project-card__preview-mark" aria-hidden="true">
-                  {project.name.slice(0, 2).toUpperCase()}
-                </div>
+                {project.image ? (
+                  <img
+                    className="project-card__image"
+                    src={project.image}
+                    alt={`Miniatura de ${project.name}`}
+                    loading="lazy"
+                  />
+                ) : (
+                  <div className="project-card__preview-mark" aria-hidden="true">
+                    {project.name.slice(0, 2).toUpperCase()}
+                  </div>
+                )}
               </div>
 
               <div className="project-card__body">

@@ -4,6 +4,31 @@
   gap: var(--space-5);
 }
 
+.project-card--locked {
+  position: relative;
+  height: clamp(170px, 24vw, 220px);
+  overflow: hidden;
+  filter: blur(7px);
+  opacity: 0.28;
+  pointer-events: none;
+  user-select: none;
+  transform: none;
+}
+
+.project-card--locked::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, transparent 20%, rgba(18, 17, 15, 0.72) 70%, var(--color-background));
+  pointer-events: none;
+}
+
+.project-expand {
+  display: flex;
+  justify-content: center;
+  margin-top: var(--space-8);
+}
+
 .project-filters {
   display: flex;
   flex-wrap: wrap;
@@ -35,10 +60,10 @@
   z-index: 3;
   bottom: var(--space-4);
   left: var(--space-4);
-  border: 1px solid var(--color-accent);
+  border: 2px solid var(--color-background);
   border-radius: 0;
-  background: var(--color-background);
-  color: var(--color-accent-hover);
+  background: var(--color-accent);
+  color: var(--color-background);
   padding: 0.35rem 0.65rem;
   font-size: 0.68rem;
   font-weight: 700;
@@ -94,6 +119,18 @@
   color: var(--color-text-muted);
   font-family: var(--font-mono);
   font-size: 0.68rem;
+  text-transform: uppercase;
+}
+
+.project-card__status {
+  border: 1px solid var(--color-accent);
+  border-radius: 0;
+  background: var(--color-background);
+  color: var(--color-accent-hover);
+  padding: 0.35rem 0.65rem;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
   text-transform: uppercase;
 }
 

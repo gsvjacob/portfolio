@@ -1,3 +1,8 @@
+@font-face {
+  font-family: Montserrat;
+  src: url("../assets/fonts/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+}
+
 :root {
   --color-background: #12110f;
   --color-surface: #1a1815;
@@ -10,8 +15,8 @@
   --color-accent-hover: #ff9648;
   --color-accent-soft: rgba(255, 107, 26, 0.14);
   --font-sans: Impact, "Arial Black", "Segoe UI", sans-serif;
-  --font-body: "Trebuchet MS", "Segoe UI", sans-serif;
-  --font-mono: "Courier New", monospace;
+  --font-body: "Montserrat", "Segoe UI", sans-serif;
+  --font-mono: "Montserrat", "Segoe UI", "Courier New", monospace;
   --radius-sm: 0.5rem;
   --radius-md: 0rem;
   --radius-lg: 1.25rem;

@@ -27,7 +27,6 @@
   grid-template-columns: minmax(0, 1.25fr) minmax(280px, 0.75fr);
   align-items: end;
   gap: clamp(2rem, 7vw, 7rem);
-  padding-block: clamp(4rem, 10vh, 7rem);
 }
 
 .hero__eyebrow {

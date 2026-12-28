@@ -13,12 +13,10 @@ function About() {
         <div className="about__grid" data-reveal>
           <div className="about__summary">
             <p>
-              Sou estudante do curso técnico em Desenvolvimento de Sistemas pelo SENAI Botucatu,
-              com interesse em desenvolvimento web e aplicações modernas.
+              Técnico em Desenvolvimento de Sistemas pelo SENAI Botucatu, com foco em desenvolvimento web e construção de aplicações. Tenho interesse em desenvolver soluções funcionais, aplicando conhecimentos técnicos na prática.
             </p>
             <p>
-              Minha trajetória é construída por meio de projetos acadêmicos e pessoais,
-              utilizando tecnologias como HTML, CSS, JavaScript, React, Java, Python e MySQL.
+              Minha experiência prática foi desenvolvida por meio de projetos acadêmicos e pessoais, envolvendo desenvolvimento front-end, integração com APIs, lógica de programação e modelagem de bancos de dados. Entre as tecnologias utilizadas estão HTML, CSS, JavaScript, React, Java, Python e MySQL.
             </p>
           </div>
 

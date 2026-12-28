@@ -5,7 +5,7 @@ export const skills = [
   },
   {
     category: 'Back-end',
-    items: ['Java', 'Python', 'MVC'],
+    items: ['Python', 'Java'],
   },
   {
     category: 'Banco de dados',

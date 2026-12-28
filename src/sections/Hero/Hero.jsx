@@ -105,14 +105,15 @@ function Hero() {
       </Container>
       <div className="hero__ticker" aria-hidden="true">
         <div className="hero__ticker-track">
-          <div className="hero__ticker-group">
-            <span>HTML / CSS / JAVASCRIPT / REACT / JAVA / PYTHON / MYSQL / GITHUB /</span>
-            <span>HTML / CSS / JAVASCRIPT / REACT / JAVA / PYTHON / MYSQL / GITHUB /</span>
-          </div>
-          <div className="hero__ticker-group">
-            <span>HTML / CSS / JAVASCRIPT / REACT / JAVA / PYTHON / MYSQL / GITHUB /</span>
-            <span>HTML / CSS / JAVASCRIPT / REACT / JAVA / PYTHON / MYSQL / GITHUB /</span>
-          </div>
+          {[0, 1].map((group) => (
+            <div className="hero__ticker-group" key={group}>
+              {Array.from({ length: 4 }, (_, i) => (
+                <span key={i}>
+                  HTML / CSS / JAVASCRIPT / REACT / JAVA / PYTHON / MYSQL / GITHUB /
+                </span>
+              ))}
+            </div>
+          ))}
         </div>
       </div>
     </section>

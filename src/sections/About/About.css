@@ -9,7 +9,7 @@
 .about__summary {
   border-left: 10px solid var(--color-accent);
   padding: var(--space-4) 0 var(--space-4) var(--space-6);
-  font-size: clamp(1.05rem, 2vw, 1.25rem);
+  font-size: clamp(0.9rem, 1vw, 1.1rem);
 }
 
 .about__summary p {

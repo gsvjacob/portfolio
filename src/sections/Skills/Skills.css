@@ -11,10 +11,6 @@
   transition: transform 240ms ease;
 }
 
-.skills-card:nth-child(2n) {
-  transform: translateY(18px);
-}
-
 .skills-card:last-child {
   border-right: 0;
 }

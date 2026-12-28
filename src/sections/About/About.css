@@ -81,6 +81,14 @@
 }
 
 @media (max-width: 700px) {
+  .about__summary {
+    font-size: 1.08rem;
+  }
+
+  .about__summary p {
+    text-align: left;
+  }
+
   .about__cards {
     grid-template-columns: 1fr;
   }
@@ -93,5 +101,14 @@
 
   .about-card:last-child {
     border-bottom: 0;
+  }
+
+  .about-card h3 {
+    font-size: 1.35rem;
+  }
+
+  .about-card p {
+    font-size: 1rem;
+    line-height: 1.55;
   }
 }

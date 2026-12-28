@@ -89,7 +89,13 @@ function Projects() {
               data-reveal
               aria-hidden={locked ? 'true' : undefined}
             >
-              <div className="project-card__preview" aria-label={`Prévia visual de ${project.name}`}>
+              <button
+                className="project-card__preview"
+                type="button"
+                aria-label={`Abrir detalhes de ${project.name}`}
+                onClick={() => setSelectedProject(project)}
+                disabled={locked}
+              >
                 <div className="project-card__preview-top">
                   <span className="project-card__status">{project.status}</span>
                   <span>{String(index + 1).padStart(2, '0')}</span>
@@ -107,7 +113,7 @@ function Projects() {
                     {project.name.slice(0, 2).toUpperCase()}
                   </div>
                 )}
-              </div>
+              </button>
 
               <div className="project-card__body">
                 <span className="project-card__category">{project.category}</span>

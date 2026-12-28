@@ -292,3 +292,40 @@
     display: none;
   }
 }
+
+@media (max-width: 700px) {
+  .hero__grid {
+    text-align: center;
+  }
+
+  .hero__eyebrow {
+    margin-inline: auto;
+  }
+
+  .hero h1,
+  .hero h1 span,
+  .hero h1 .hero__typewriter {
+    margin-inline: auto;
+  }
+
+  .hero h1 {
+    max-width: 100%;
+  }
+
+  .hero__intro {
+    font-size: 1.08rem;
+    line-height: 1.65;
+  }
+
+  .hero__actions {
+    display: grid;
+    grid-template-columns: 1fr;
+    width: 100%;
+  }
+
+  .hero__actions .button,
+  .hero__actions a,
+  .hero__actions button {
+    width: 100%;
+  }
+}

@@ -34,14 +34,14 @@
   color: var(--color-accent-hover);
   font-family: var(--font-body);
   font-size: 1rem;
-  font-weight: 900;
+  font-weight: 700;
   letter-spacing: -0.04em;
 }
 
 .brand__name {
   font-family: var(--font-body);
   font-size: 1.05rem;
-  font-weight: 400;
+  font-weight: 700;
   letter-spacing: 0.02em;
   text-transform: uppercase;
 }

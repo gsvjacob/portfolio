@@ -66,7 +66,7 @@
   color: var(--color-background);
   padding: 0.35rem 0.65rem;
   font-size: 0.68rem;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .project-empty {
@@ -137,7 +137,7 @@
   padding: 0.35rem 0.65rem;
   font-family: var(--font-mono);
   font-size: 0.68rem;
-  font-weight: 700;
+  font-weight: 600;
   text-transform: uppercase;
 }
 
@@ -168,7 +168,7 @@
   color: var(--color-accent-hover);
   font-family: var(--font-mono);
   font-size: clamp(1.1rem, 3vw, 1.6rem);
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: -0.08em;
   transform: rotate(-4deg);
 }
@@ -188,6 +188,8 @@
   margin: var(--space-2) 0 var(--space-3);
   font-size: clamp(1.25rem, 3vw, 1.55rem);
   letter-spacing: -0.035em;
+  word-break: normal;
+  overflow-wrap: normal;
 }
 
 .project-card__body > p {

@@ -40,7 +40,7 @@
   color: var(--color-accent-hover);
   font-family: var(--font-mono);
   font-size: 0.72rem;
-  font-weight: 900;
+  font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   transform: rotate(-1deg);
@@ -60,11 +60,40 @@
   margin: 0;
   font-family: var(--font-sans);
   font-size: clamp(4.8rem, 11.5vw, 10.5rem);
-  font-weight: 400;
+  font-weight: 900;
   line-height: 0.78;
   letter-spacing: -0.055em;
   text-transform: uppercase;
-  text-wrap: balance;
+  text-wrap: wrap;
+  word-break: normal;
+  overflow-wrap: normal;
+}
+
+.hero h1 .hero__name {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 0.16em;
+  margin: 0;
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: .9em;
+  line-height: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  font-weight: inherit;
+}
+
+.hero h1 .hero__name>span {
+  display: inline-block;
+  margin: 0;
+  white-space: nowrap;
+  color: inherit;
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  font-weight: inherit;
 }
 
 .hero h1 span {
@@ -76,6 +105,7 @@
   line-height: 1.15;
   letter-spacing: -0.02em;
   text-transform: none;
+  font-weight: 500;
 }
 
 .hero h1 .hero__typewriter {
@@ -136,7 +166,7 @@
   background: var(--color-surface);
   box-shadow: 18px 18px 0 rgba(255, 107, 26, 0.12);
   transform: rotate(3deg);
-  transition: transform 600ms cubic-bezier(.2,.8,.2,1);
+  transition: transform 600ms cubic-bezier(.2, .8, .2, 1);
 }
 
 .hero__visual:hover .hero__panel {
@@ -199,7 +229,7 @@
   color: var(--color-cream);
   font-family: var(--font-mono);
   font-size: 0.68rem;
-  font-weight: 900;
+  font-weight: 600;
   text-transform: uppercase;
 }
 
@@ -226,7 +256,7 @@
   color: var(--color-background);
   font-family: var(--font-mono);
   font-size: 0.72rem;
-  font-weight: 900;
+  font-weight: 700;
   line-height: 38px;
   white-space: nowrap;
   text-transform: uppercase;
@@ -250,15 +280,22 @@
 }
 
 @keyframes ticker {
-  to { transform: translateX(-50%); }
+  to {
+    transform: translateX(-50%);
+  }
 }
 
 @keyframes cursor-blink {
-  50% { opacity: 0; }
+  50% {
+    opacity: 0;
+  }
 }
 
 @keyframes status-pulse {
-  50% { opacity: 0.35; transform: scale(0.75); }
+  50% {
+    opacity: 0.35;
+    transform: scale(0.75);
+  }
 }
 
 @media (max-width: 860px) {
@@ -296,6 +333,20 @@
 @media (max-width: 700px) {
   .hero__grid {
     text-align: center;
+  }
+
+  .hero h1 .hero__name {
+    justify-content: center;
+  }
+
+  .hero__visual {
+    width: 100%;
+    max-width: 520px;
+    margin-inline: auto;
+  }
+
+  .hero__panel {
+    inset: 12% 3% 8% 3%;
   }
 
   .hero__eyebrow {

@@ -14,7 +14,7 @@
   --color-accent: #ff6b1a;
   --color-accent-hover: #ff9648;
   --color-accent-soft: rgba(255, 107, 26, 0.14);
-  --font-sans: Impact, "Arial Black", "Segoe UI", sans-serif;
+  --font-sans: "Montserrat", "Segoe UI", sans-serif;
   --font-body: "Montserrat", "Segoe UI", sans-serif;
   --font-mono: "Montserrat", "Segoe UI", "Courier New", monospace;
   --radius-sm: 0.5rem;

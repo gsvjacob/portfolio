@@ -62,7 +62,10 @@ function Hero() {
             Desenvolvimento de software
           </p>
           <h1 id="hero-title">
-            Gustavo Jacob
+            <span className="hero__name">
+              <span>Gustavo</span>{' '}
+              <span>Jacob</span>
+            </span>
             <span className="hero__typewriter">
               {writtenText}<span className="hero__cursor" aria-hidden="true">_</span>
             </span>

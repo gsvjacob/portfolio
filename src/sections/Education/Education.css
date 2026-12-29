@@ -40,17 +40,19 @@
   color: var(--color-accent);
   font-family: var(--font-mono);
   font-size: 0.68rem;
-  font-weight: 900;
+  font-weight: 600;
   text-transform: uppercase;
 }
 
 .timeline-item h3 {
   margin: var(--space-4) 0 var(--space-2);
   font-family: var(--font-sans);
-  font-weight: 400;
+  font-weight: 700;
   font-size: 1.25rem;
   line-height: 1.05;
   text-transform: uppercase;
+  word-break: normal;
+  overflow-wrap: normal;
 }
 
 .timeline-item p {
@@ -62,7 +64,7 @@
 .timeline-item__institution {
   margin: var(--space-2) 0 0 !important;
   color: var(--color-text) !important;
-  font-weight: 900;
+  font-weight: 700;
 }
 
 @media (max-width: 900px) {

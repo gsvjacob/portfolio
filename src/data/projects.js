@@ -1,8 +1,10 @@
+const assetBase = import.meta.env.BASE_URL
+
 export const projects = [
   {
     id: 'barbershop-landing-page',
     name: 'Barbershop Landing Page',
-    image: '/images/barbershop.png',
+    image: `${assetBase}images/barbershop.png`,
     description: 'Landing page responsiva para uma barbearia, publicada como aplicação web.',
     category: 'Web',
     technologies: ['TypeScript', 'JavaScript', 'CSS'],
@@ -18,7 +20,7 @@ export const projects = [
   {
     id: 'genius',
     name: 'Genius',
-    image: '/images/genius.png',
+    image: `${assetBase}images/genius.png`,
     description: 'Aplicação web desenvolvida com JavaScript e publicada pelo GitHub Pages.',
     category: 'Web',
     technologies: ['HTML', 'CSS', 'JavaScript', 'GitHub Pages'],
@@ -30,7 +32,7 @@ export const projects = [
   {
     id: 'html-css',
     name: 'HTML e CSS',
-    image: '/images/hmtl-css.png',
+    image: `${assetBase}images/hmtl-css.png`,
     description: 'Repositório de estudos realizados durante o curso de HTML5 e CSS3.',
     category: 'Estudos',
     technologies: ['HTML', 'CSS'],
@@ -40,7 +42,7 @@ export const projects = [
   {
     id: 'use-hooks',
     name: 'useHooks',
-    image: '/images/use-hooks.png',
+    image: `${assetBase}images/use-hooks.png`,
     description: 'Repositório de estudos práticos sobre Hooks e componentes React.',
     category: 'React',
     technologies: ['React', 'JavaScript', 'Hooks'],
@@ -51,7 +53,7 @@ export const projects = [
   {
     id: 'react-repo-api',
     name: 'ReactRepoAPI',
-    image: '/images/react-repo-api.png',
+    image: `${assetBase}images/react-repo-api.png`,
     description: 'Projeto React para consulta e apresentação de dados obtidos por API.',
     category: 'React',
     technologies: ['React', 'JavaScript', 'API'],
@@ -65,7 +67,7 @@ export const projects = [
   {
     id: 'sistema-navegacao-academica',
     name: 'Sistema de Navegação Acadêmica',
-    image: '/images/nav-academica.png',
+    image: `${assetBase}images/nav-academica.png`,
     description: 'Aplicação JavaScript voltada a navegação de conteúdos acadêmicos.',
     category: 'Aplicação',
     technologies: ['HTML', 'CSS', 'JavaScript'],
@@ -76,7 +78,7 @@ export const projects = [
   {
     id: 'react-github',
     name: 'React GitHub',
-    image: '/images/react-github.png',
+    image: `${assetBase}images/react-github.png`,
     description: 'Projeto React relacionado à integração e exploração de informações do GitHub.',
     category: 'React',
     technologies: ['React', 'JavaScript', 'Bootstrap', 'GitHub'],
@@ -87,7 +89,7 @@ export const projects = [
   {
     id: 'curriculo',
     name: 'Currículo',
-    image: '/images/curriculo.png',
+    image: `${assetBase}images/curriculo.png`,
     description: 'Currículo online e portfólio anterior desenvolvido com HTML, CSS e Bootstrap.',
     category: 'Web',
     technologies: ['HTML', 'CSS', 'Bootstrap'],

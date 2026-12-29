@@ -16,7 +16,7 @@
   bottom: -0.32em;
   color: rgba(243, 234, 211, 0.035);
   font-family: var(--font-sans);
-  font-weight: 400;
+  font-weight: 900;
   font-size: clamp(8rem, 22vw, 19rem);
   line-height: 1;
   pointer-events: none;
